@@ -1,0 +1,6 @@
+# 국민생아구찜 홈페이지 — 모든 검색 로봇과 AI 로봇(GPTBot·ClaudeBot 포함)이 읽을 수 있게 열어 둠
+# (근거: 00_본부\정리\할일_20261210_출장후_도메인·티스토리·AI홍보.md 4-5번)
+User-agent: *
+Allow: /
+
+Sitemap: https://xn--2e0bb592i0we99fnzl.kr/sitemap.xml
