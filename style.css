@@ -206,6 +206,7 @@ section[id]{scroll-margin-top:124px}
 .reasons b{display:block;font-size:var(--t20);font-weight:700}
 .reasons p{margin:8px 0 0;color:var(--sub);font-size:var(--t16);line-height:1.6}
 @media (max-width:1000px){.reasons{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:561px){.reasons div:last-child{grid-column:span 2}}
 @media (max-width:560px){.reasons{grid-template-columns:minmax(0,1fr);gap:12px}}
 
 /* 질문 쪽 */
