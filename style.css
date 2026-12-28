@@ -263,13 +263,14 @@ footer .back a{color:var(--foot-strong);font-weight:700}
 @media (min-width:1000px){body{zoom:1.15}}
 
 /* ── 시안 라 처음 쪽 ── */
-.hero .wrap{padding-block:40px 64px}
+.hero .wrap{padding-block:20px 64px}
 .hero h1{font-size:clamp(56px,12vw,128px);line-height:1.02}
 .hero .sub{margin-top:16px;font-size:clamp(18px,2.4vw,22px);color:var(--sub);max-width:26em}
 .hero .acts{margin-top:24px}
-.hero .frame{margin-top:32px;border-radius:32px;overflow:hidden;background:var(--brown);color:var(--apricot)}
-.hero video{width:100%;aspect-ratio:16/9;object-fit:cover}
-@media (max-width:700px){.hero video{aspect-ratio:4/3}}
+.hero .frame{margin-bottom:28px;border-radius:32px;overflow:hidden;background:var(--brown);color:var(--apricot)}
+/* 12-29 대표님: 동영상을 제목 위로. 열자마자 다 보이게 높이를 화면에 맞춤 */
+.hero video{width:100%;height:clamp(220px,42vh,480px);object-fit:cover}
+@media (max-width:700px){.hero video{height:auto;aspect-ratio:4/3}}
 
 /* 대표 메뉴: 둥근 카드 */
 .cards{list-style:none;margin:32px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
