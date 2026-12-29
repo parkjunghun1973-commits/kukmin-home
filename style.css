@@ -308,3 +308,4 @@ footer .back a{color:var(--foot-strong);font-weight:700}
 .money .cost h3{font-size:var(--t18);color:var(--band-sub);margin-bottom:12px}
 @media (max-width:760px){.edge{grid-template-columns:minmax(0,1fr);gap:12px}.edge li{padding:20px 20px 20px 80px}.edge .n{left:20px;top:20px;width:44px;height:44px}}
 .edge .why{margin:12px 0 0;color:var(--band-big);font-size:var(--t20);font-weight:700;line-height:1.4}
+#wok{margin-top:48px}
