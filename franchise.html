@@ -207,8 +207,9 @@ var d=new FormData(f);if(!d.get('name')||!d.get('tel')||!d.get('area')){m.textCo
 if(!f.ok.checked){m.textContent='개인정보 수집 동의에 체크해 주세요.';return;}
 var p=new URLSearchParams();['name','tel','area','kind','memo','hp'].forEach(function(k){p.append(k,d.get(k)||'');});p.append('page',location.pathname.split('/').pop()||'index.html');
 b.disabled=true;m.textContent='보내는 중입니다.';
-fetch(URL,{method:'POST',mode:'no-cors',body:p}).then(function(){f.reset();m.textContent='상담 신청을 받았습니다. 본사에서 전화드리겠습니다.';})
-.catch(function(){m.textContent='보내지 못했습니다. 1522-4794로 전화 주세요.';}).finally(function(){b.disabled=false;});});})();
+var c=new AbortController(),w=setTimeout(function(){c.abort();},30000);
+fetch(URL,{method:'POST',body:p,signal:c.signal}).then(function(r){if(!r.ok)throw 0;return r.text();}).then(function(t){if(t.trim()!=='ok')throw 0;f.reset();m.textContent='상담 신청을 받았습니다. 본사에서 전화드리겠습니다.';})
+.catch(function(){m.textContent='보내지 못했습니다. 1522-4794로 전화 주세요.';}).finally(function(){clearTimeout(w);b.disabled=false;});});})();
 </script>
 </main>
 
